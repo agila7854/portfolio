@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A. Agila | Professional Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)),
+    url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+  color:#fff;
+}
+
+/* ===== HEADER ===== */
+header{
+  text-align:center;
+  padding:60px 20px 40px;
+}
+
+header h1{
+  font-size:46px;
+}
+
+header span{
+  color:#ff77b7;
+}
+
+header p{
+  font-size:18px;
+  opacity:0.9;
+}
+
+/* ===== NAV ===== */
+nav{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:14px;
+  padding:18px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(12px);
+}
+
+nav button{
+  border:none;
+  padding:12px 28px;
+  border-radius:30px;
+  cursor:pointer;
+  font-weight:600;
+  background:#fff;
+  color:#000;
+  transition:0.35s;
+  box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+nav button:hover{
+  transform:translateY(-4px) scale(1.08);
+}
+
+/* ===== SLIDES ===== */
+.slide{
+  display:none;
+  animation:fadeUp 0.7s ease;
+}
+
+.slide.active{
+  display:block;
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(40px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* ===== CARD ===== */
+.card{
+  max-width:900px;
+  margin:50px auto;
+  padding:45px;
+  border-radius:30px;
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(18px);
+  box-shadow:0 30px 55px rgba(0,0,0,0.45);
+}
+
+/* ===== ABOUT ME – VERTICAL ===== */
+.about-wrap{
+  display:flex;
+  gap:35px;
+  align-items:center;
+}
+
+.about-line{
+  width:6px;
+  height:180px;
+  background:#ff77b7;
+  border-radius:10px;
+}
+
+.about-text p{
+  font-size:18px;
+  line-height:1.9;
+}
+
+/* ===== TITLES ===== */
+h2{
+  text-align:center;
+  font-size:32px;
+  margin-bottom:25px;
+}
+
+h2::after{
+  content:'';
+  width:90px;
+  height:4px;
+  background:#ff77b7;
+  display:block;
+  margin:12px auto 0;
+  border-radius:6px;
+}
+
+/* ===== SKILLS ===== */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:22px;
+}
+
+.skill{
+  padding:25px;
+  border-radius:22px;
+  text-align:center;
+  background:rgba(255,119,183,0.35);
+  font-weight:600;
+  transition:0.35s;
+}
+
+.skill:hover{
+  background:#fff;
+  color:#ff3f9b;
+  transform:translateY(-6px) scale(1.05);
+}
+
+/* ===== EXPERIENCE – CENTER CIRCLE ===== */
+.circle{
+  width:260px;
+  height:260px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#ff5fa2,#ff9acb);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  margin:30px auto;
+  padding:30px;
+  font-weight:600;
+  box-shadow:0 20px 40px rgba(255,95,162,0.6);
+}
+
+/* ===== CONTACT – DIFFERENT STYLE ===== */
+.contact-box{
+  display:grid;
+  gap:20px;
+}
+
+.contact-item{
+  padding:18px;
+  border-radius:20px;
+  background:rgba(0,0,0,0.45);
+  text-align:center;
+  font-size:17px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+  opacity:0.85;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1><span>A.</span> Agila</h1>
+  <p>UI & UX Designer | Web Developer</p>
+</header>
+
+<nav>
+  <button onclick="showSlide('about')">About</button>
+  <button onclick="showSlide('education')">Education</button>
+  <button onclick="showSlide('skills')">Skills</button>
+  <button onclick="showSlide('experience')">Experience</button>
+  <button onclick="showSlide('project')">Project</button>
+  <button onclick="showSlide('contact')">Contact</button>
+</nav>
+
+<!-- ABOUT -->
+<div id="about" class="slide active">
+  <div class="card">
+    <h2>About Me</h2>
+    <div class="about-wrap">
+      <div class="about-line"></div>
+      <div class="about-text">
+        <p>
+          Hi, I’m <b>A. Agila</b>, a creative <b>UI & UX Designer</b> and
+          <b>Web Developer</b>. I enjoy designing clean user interfaces,
+          building secure web applications, and continuously learning
+          new technologies to grow professionally.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<div id="education" class="slide">
+  <div class="card">
+    <h2>Education</h2>
+    <div class="skills-grid">
+      <div class="skill">Sri Sarada Vidayalaya</div>
+      <div class="skill">Matric Hr. Sec. School</div>
+      <div class="skill">Ulundurpet</div>
+    </div>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div id="skills" class="slide">
+  <div class="card">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div>
+      <div class="skill">Cyber Security</div>
+      <div class="skill">Database</div>
+      <div class="skill">UI / UX Design</div>
+    </div>
+  </div>
+</div>
+
+<!-- EXPERIENCE -->
+<div id="experience" class="slide">
+  <div class="card">
+    <h2>Experience</h2>
+    <div class="circle">
+      8 Queens Software Company<br><br>
+      Chennai
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT -->
+<div id="project" class="slide">
+  <div class="card">
+    <h2>Project</h2>
+    <p style="text-align:center;font-size:18px;line-height:1.9;">
+      <b>Neuro Assist</b><br><br>
+      AI & AR powered virtual memory solution designed to improve
+      cognitive assistance and memory support through intelligent
+      technology.
+    </p>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="slide">
+  <div class="card">
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <div class="contact-item">📞 8807647753</div>
+      <div class="contact-item">📧 ammuu7854@gmail.com</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2025 A. Agila | Professional Portfolio
+</footer>
+
+<script>
+function showSlide(id){
+  document.querySelectorAll('.slide')
+    .forEach(slide=>slide.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
